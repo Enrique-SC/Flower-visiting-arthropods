@@ -1,0 +1,5 @@
+sample	Site	Vegetation
+1MMX	Meztitlan	Xerophitic scrublands
+2MSB	Meztitlan	Deciduous forest
+3TMX	Tehuacan	Xerophitic scrublands
+4TSB	Tehuacan	Deciduous Forest
